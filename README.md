@@ -364,7 +364,7 @@ examples/        three-page sample contract and claim files
 docs/            architecture notes
 ```
 
-See [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for the data flow and design decisions.
+See [`docs/ARCHITECTURE.md`](https://github.com/1079516242-boop/pdf-citation-verifier/blob/main/docs/ARCHITECTURE.md) for the data flow and design decisions.
 
 ## Contributing
 
@@ -374,4 +374,4 @@ conservative (same meaning for a human reader) and covered by tests.
 
 ## License
 
-MIT — see [`LICENSE`](LICENSE).
+MIT — see [`LICENSE`](https://github.com/1079516242-boop/pdf-citation-verifier/blob/main/LICENSE).

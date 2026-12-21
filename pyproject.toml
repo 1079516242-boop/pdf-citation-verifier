@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,15 +7,15 @@ name = "pdf-citation-verifier"
 version = "0.1.0"
 description = "Deterministic verbatim verification and page location of quoted text in PDF and text documents."
 readme = "README.md"
-license = { text = "MIT" }
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.9"
-authors = [{ name = "pdf-citation-verifier contributors" }]
+authors = [{ name = "Jabin Song", email = "jabin@filmislandai.com" }]
 keywords = ["pdf", "citations", "verification", "hallucination", "nlp", "cli"]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Developers",
     "Intended Audience :: Legal Industry",
-    "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3 :: Only",
     "Topic :: Text Processing",
@@ -32,7 +32,7 @@ pdf-citation-verifier = "pdf_citation_verifier.cli:main"
 pcv = "pdf_citation_verifier.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/1079516242-boop/pdf-citation-verifier"
+Homepage = "https://filmislandai.com"
 Repository = "https://github.com/1079516242-boop/pdf-citation-verifier"
 Issues = "https://github.com/1079516242-boop/pdf-citation-verifier/issues"
 
