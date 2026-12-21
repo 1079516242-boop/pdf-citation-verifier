@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf-citation-verifier"
+version = "0.1.0"
+description = "Deterministic verbatim verification and page location of quoted text in PDF and text documents."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "pdf-citation-verifier contributors" }]
+keywords = ["pdf", "citations", "verification", "hallucination", "nlp", "cli"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Legal Industry",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Text Processing",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.optional-dependencies]
+pdf = ["pypdf>=4.0"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+pdf-citation-verifier = "pdf_citation_verifier.cli:main"
+pcv = "pdf_citation_verifier.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/1079516242-boop/pdf-citation-verifier"
+Repository = "https://github.com/1079516242-boop/pdf-citation-verifier"
+Issues = "https://github.com/1079516242-boop/pdf-citation-verifier/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "W", "I"]
