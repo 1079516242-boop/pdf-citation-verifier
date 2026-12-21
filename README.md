@@ -64,7 +64,16 @@ document text.
 Python 3.9 or newer.
 
 ```bash
-# From a clone of this repository
+# From PyPI — core tool (plain text, Markdown and HTML; standard library only)
+pip install pdf-citation-verifier
+
+# From PyPI — with PDF support (adds pypdf)
+pip install "pdf-citation-verifier[pdf]"
+```
+
+Or from a clone of this repository:
+
+```bash
 git clone https://github.com/1079516242-boop/pdf-citation-verifier.git
 cd pdf-citation-verifier
 
